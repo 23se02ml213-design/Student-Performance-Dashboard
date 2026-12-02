@@ -255,14 +255,16 @@ Load CSV Data (Students, Scores, Attendance, Behavior)
 <div align="center">
 
 ### 🏠 Page 1 — Student Overview
-c:\Users\hp\OneDrive\Desktop\Student performance dashboard\output\page 1.png
+<img width="1326" height="738" alt="page 1" src="https://github.com/user-attachments/assets/ea1ab0f6-a373-41fd-9907-254e8c0ffeb6" />
+
 
 *KPI cards, subject and term scores, behavior distribution, student-wise table and key insights*
 
 <br/>
 
 ### 👤 Page 2 — Student Profile
-c:\Users\hp\OneDrive\Desktop\Student performance dashboard\output\page 2.png
+<img width="1325" height="742" alt="page 2" src="https://github.com/user-attachments/assets/3553437a-3272-472e-9f23-256523378171" />
+
 *Single-student KPIs, subject scores, exam-wise score table and behavior types*
 
 </div>
